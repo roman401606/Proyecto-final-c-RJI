@@ -1,0 +1,22 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <!-- Capa de Acceso a Datos: repositorios ADO.NET para Microsoft SQL Server -->
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <RootNamespace>TallerMecanico.Datos</RootNamespace>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.Data.SqlClient" Version="5.2.2" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\TallerMecanico.Dominio\TallerMecanico.Dominio.csproj" />
+  </ItemGroup>
+
+  <!-- El script de creación de la base se embebe para que la app y las pruebas puedan crearla -->
+  <ItemGroup>
+    <EmbeddedResource Include="..\..\database\TallerMecanicoDB.sql" LogicalName="TallerMecanicoDB.sql" Link="Scripts\TallerMecanicoDB.sql" />
+  </ItemGroup>
+
+</Project>
