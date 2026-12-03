@@ -1,0 +1,16 @@
+<Project>
+  <!--
+    Propiedades comunes para todos los proyectos de la solución.
+    - GenerateDocumentationFile: genera el XML de documentación a partir de los comentarios ///.
+    - Nullable: activa el análisis de referencias nulas.
+  -->
+  <PropertyGroup>
+    <LangVersion>latest</LangVersion>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <GenerateDocumentationFile>true</GenerateDocumentationFile>
+    <Authors>Equipo RJI (Roman, Isaac, Josué)</Authors>
+    <Product>Sistema de Gestión para Taller Mecánico</Product>
+    <Version>1.0.0</Version>
+  </PropertyGroup>
+</Project>
