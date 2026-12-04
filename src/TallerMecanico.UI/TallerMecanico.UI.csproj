@@ -1,0 +1,28 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <!-- Capa de Presentación: formularios Windows Forms -->
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <RootNamespace>TallerMecanico.UI</RootNamespace>
+    <AssemblyName>TallerMecanico</AssemblyName>
+    <ApplicationHighDpiMode>SystemAware</ApplicationHighDpiMode>
+    <ApplicationVisualStyles>true</ApplicationVisualStyles>
+    <ApplicationDefaultFont>Segoe UI, 10pt</ApplicationDefaultFont>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\TallerMecanico.Dominio\TallerMecanico.Dominio.csproj" />
+    <ProjectReference Include="..\TallerMecanico.Datos\TallerMecanico.Datos.csproj" />
+    <ProjectReference Include="..\TallerMecanico.Servicios\TallerMecanico.Servicios.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <!-- Configuración del negocio (se copia junto al ejecutable) -->
+    <None Update="appsettings.json" CopyToOutputDirectory="PreserveNewest" />
+    <!-- Archivos CSV de ejemplo para probar la importación -->
+    <None Include="..\..\ejemplos\*.csv" Link="ejemplos\%(Filename)%(Extension)" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+
+</Project>
