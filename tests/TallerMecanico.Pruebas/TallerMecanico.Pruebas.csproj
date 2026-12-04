@@ -1,0 +1,31 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <!-- Proyecto de pruebas: unitarias (lógica de negocio) e integración (SQL Server y archivos) -->
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <IsPackable>false</IsPackable>
+    <!-- CS1591: los métodos de prueba se documentan con su nombre descriptivo.
+         MSTEST0037: sugerencias de estilo de aserciones (se usan aserciones clásicas a propósito). -->
+    <NoWarn>$(NoWarn);CS1591;MSTEST0037</NoWarn>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="MSTest" Version="4.0.2" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Using Include="Microsoft.VisualStudio.TestTools.UnitTesting" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\src\TallerMecanico.Dominio\TallerMecanico.Dominio.csproj" />
+    <ProjectReference Include="..\..\src\TallerMecanico.Datos\TallerMecanico.Datos.csproj" />
+    <ProjectReference Include="..\..\src\TallerMecanico.Servicios\TallerMecanico.Servicios.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <!-- Cadena de conexión de la base de datos de pruebas (TallerMecanicoDB_Pruebas) -->
+    <None Update="appsettings.pruebas.json" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+
+</Project>
