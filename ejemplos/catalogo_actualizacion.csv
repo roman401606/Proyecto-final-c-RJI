@@ -1,0 +1,18 @@
+Codigo,Descripcion,Tipo,Precio,Existencia
+SRV-001,Cambio de aceite y filtro (mano de obra),Servicio,380.00,0
+SRV-002,Afinación mayor,Servicio,1200.00,0
+SRV-007,Cambio de amortiguadores (mano de obra),Servicio,900.00,0
+SRV-008,"Limpieza de inyectores, con ultrasonido",Servicio,750.50,0
+REF-001,Aceite sintético 5W-30 (litro),Refaccion,195.00,120
+REF-008,Amortiguador delantero,Refacción,1450.00,12
+REF-009,Batería 12V 600A,Part,"$2,350.00",8
+REF-010,Líquido de frenos DOT 4,Refaccion,abc,10
+REF-011,,Refaccion,99.00,5
+REF-012,Banda de distribución,Herramienta,680.00,4
+REF-013,Tapón de cárter,Refaccion,-15.00,30
+REF-014,Foco H4 halógeno,Refaccion,85.00
+REF-015,Limpiaparabrisas 22",Refaccion,140.00,25,extra
+SRV-007,Cambio de amortiguadores (mano de obra),Servicio,950.00,0
+REF-016,Filtro de cabina®™,Refaccion,210.00,15
+
+REF-017,Anticongelante (litro),Refaccion,95.00,diez
